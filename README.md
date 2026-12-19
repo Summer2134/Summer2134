@@ -54,11 +54,40 @@ I design and operate **Vafels Media** — a 24/7 ecosystem of Telegram channels,
 
 ---
 
+### Vafels Discord Ecosystem
+
+<p align="center">
+  <img src="./discord-banner.png" alt="Vafels Discord Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/vafels"><img src="https://img.shields.io/badge/Discord-Join_Vafels-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://vafels.ru/"><img src="https://img.shields.io/badge/Website-vafels.ru-0A0B0E?style=for-the-badge&logo=googlechrome&logoColor=7FE3D1" alt="Website" /></a>
+  <a href="https://vafels.ru/#app"><img src="https://img.shields.io/badge/Vafels_App-V5_Live-0A0B0E?style=for-the-badge&logo=rocket&logoColor=7FE3D1" alt="Vafels App V5" /></a>
+</p>
+
+Full-stack Russian Discord community & interactive Activity suite built from scratch without heavy frontend frameworks — real-time spectating, music streaming, multiplayer 3D driving, and server economy.
+
+| Module | Description |
+|---|---|
+| **Vafels App V5** | Embedded Discord Activity with Obsidian Studio UI: **LIVE real-time spectating** for slots, CS2 cases & upgrades (viewer HUD + reactions), roulette, blackjack, crash, mines, chess & Winter Hub (Tree, Advent, Snowflakes) on virtual chips. |
+| **VMusic** | 3-panel voice music player integrating **Yandex Music** & **SoundCloud**, Spotify/VK link playback, live synced karaoke lyrics, **Bass Boost / Slowed / Nightcore** audio filters, artist cards & DJ rights transfer. |
+| **Перекуп & 3D-Drift** | Auto-market trading simulator (auctions, rare plates, yachts, aviation) + **multiplayer WebGL night 3D-drift** across 5 tracks directly inside Discord voice. |
+| **VBot** | Custom `discord.js v14` + PostgreSQL engine: Components V2 showcases, onboarding & icon-only gender roles, economy, Nitro rewards, Telegram bridge, AI-powered digests & automated deploys. |
+| **vafels.ru** | Landing page with interactive 3D WebGL chrome hero, live server online counter, and Obsidian Studio product showcase. |
+
+---
+
 ### Tech Stack
 
 <p>
+  <img src="https://img.shields.io/badge/TypeScript-0A0B0E?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-0A0B0E?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0A0B0E?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Discord.js-0A0B0E?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord.js" />
   <img src="https://img.shields.io/badge/Python-0A0B0E?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-0A0B0E?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/WebGL-0A0B0E?style=flat-square&logo=webgl&logoColor=990000" alt="WebGL" />
   <img src="https://img.shields.io/badge/Electron-0A0B0E?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" />
   <img src="https://img.shields.io/badge/FFmpeg-0A0B0E?style=flat-square&logo=ffmpeg&logoColor=007808" alt="FFmpeg" />
   <img src="https://img.shields.io/badge/SQLite-0A0B0E?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
@@ -71,6 +100,7 @@ I design and operate **Vafels Media** — a 24/7 ecosystem of Telegram channels,
 
 ### Links & Contact
 
+- **Vafels Discord:** https://discord.gg/vafels · **Landing:** https://vafels.ru/
 - **Vafels Media Landing:** https://summer2134.github.io/vafels-media/
 - **Telegram Mini App:** https://summer2134.github.io/media-ops-miniapp/
 - **Partnerships & Ads:** [@g888ng](https://t.me/g888ng)
