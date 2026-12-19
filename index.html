@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>blesdx / Vafels</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0c0e;color:#eee9df;font:15px system-ui;display:grid;align-content:center;min-height:100svh}main{width:min(100%,1800px);margin:auto}header,footer{display:flex;align-items:center;gap:18px;padding:22px 4%;flex-wrap:wrap}strong{font-size:20px;letter-spacing:-.04em}header small{color:#acadaf;margin-right:auto}button,a,label{cursor:pointer;background:none;color:inherit;text-decoration:none;border:none;font:inherit;padding:0}footer{justify-content:center;color:#ced0d2;font-size:14px}button:hover,a:hover,label:hover{color:#ffd18d}section{position:relative;isolation:isolate}svg,img{display:block;width:100%;height:auto}section>a,section>button{position:absolute;border-radius:6px;min-height:32px}section :is(button,a):is(:hover,:focus-visible){outline:1px solid #ffc278;box-shadow:0 0 15px #f4bf6555}#dog{left:81%;top:57%;width:17%;height:17%}#lamp{left:75%;top:52%;height:15%;width:4.7%}#music{left:64.6%;top:39%;width:6.5%;height:28%}
+#name{left:4%;top:16%;width:21%;height:20%}#site{left:36.4%;top:38.2%;width:27%;height:24%}
+#eyes,#heart{opacity:0}#eyes{transform-origin:0 536px;transform:scaleY(.04);transition:.35s}#heart{transition:1s;transform:translateY(35px)}
+.awake #eyes,.awake #heart{opacity:1;transform:none}.off #light,.off #shade{animation:none!important;opacity:0}.off #shade{opacity:.89}
+.off #room{filter:brightness(.7)}#room{transition:filter .6s}#shade{opacity:0;transition:.35s}
+.paused svg *{animation-play-state:paused!important}#song{text-align:center;color:#ffd69c;overflow-wrap:anywhere;margin:0 10px 12px}audio{display:block;max-width:90%;margin:auto}[hidden]{display:none}
+@media(max-width:650px){footer,header{font-size:12px;gap:13px}header small{width:100%;order:3}footer{padding:18px 6px}}
+</style>
+<main><header><strong>blesdx</strong><small>Нажми на вывеску, мониторы, лампу или щенка</small><a href="https://github.com/Summer2134">GitHub ↗</a><button id="pause">Пауза</button></header>
+<section><div id="room"><img src="room/scene.jpg" alt="Студия blesdx над горным озером"></div>
+<a id="name" aria-label="Telegram" href="https://t.me/blesdx" target="_blank" rel="noopener"></a>
+<a id="site" aria-label="Vafels" href="https://vafels.ru/#app" target="_blank" rel="noopener"></a>
+<button id="music" aria-label="Выбрать музыку"></button><button id="lamp" aria-label="Свет" aria-pressed="true"></button><button id="dog" aria-label="Погладить щенка"></button>
+</section>
+<footer><a href="https://vafels.ru/">Vafels ↗</a><a href="https://discord.gg/vafels">VMusic ↗</a><button id="track">Свой трек</button><button id="lights">Свет</button><button id="pet">Погладить</button><a href="https://t.me/blesdx">Telegram ↗</a></footer>
+<input hidden type="file" accept="audio/*" id="file"><div id="song" role="status"></div><audio hidden controls></audio></main>
+<script type="module">
+const el=id=>document.getElementById(id),root=document.body;
+const audio=document.querySelector('audio');
+let timer,url;
+el('dog').onclick=el('pet').onclick=()=>{
+  root.classList.add('awake');clearTimeout(timer);
+  timer=setTimeout(()=>root.classList.remove('awake'),3800);
+};
+el('lamp').onclick=el('lights').onclick=()=>{
+  el('lamp').setAttribute('aria-pressed',!root.classList.toggle('off'));
+};
+el('pause').onclick=()=>el('pause').textContent=root.classList.toggle('paused')?'Продолжить':'Пауза';
+el('track').onclick=el('music').onclick=()=>el('file').click();
+el('file').onchange=()=>{
+  const f=el('file').files[0];if(!f)return;
+  if(url)URL.revokeObjectURL(url);
+  audio.src=url=URL.createObjectURL(f);audio.hidden=false;el('song').textContent=f.name;
+  audio.play().catch(()=>el('song').textContent='Выбери аудиофайл в формате MP3 или WAV');
+};
+function progress(){
+  const p=el('sound')?.lastElementChild;if(!p||!audio.duration)return;
+  p.style.animation='none';p.style.transform='scaleX('+audio.currentTime/audio.duration+')';
+  for(const bar of document.querySelectorAll('#sound rect'))bar.style.animationPlayState=audio.paused?'paused':'';
+}
+audio.ontimeupdate=audio.onplay=audio.onpause=progress;
+const svg=await fetch('room/studio.svg').then(r=>r.text());
+const scene=new DOMParser().parseFromString(svg,'image/svg+xml').documentElement;
+if(scene.localName==='svg'){
+  el('room').replaceChildren(document.importNode(scene,true));
+  document.querySelector('svg').insertAdjacentHTML('beforeend',`
+  <rect id="shade" x="1464" y="458" width="70" height="74" rx="14" fill="#382413"/>
+  <g id="eyes" fill="#23130a" stroke="#6b391c" stroke-width="2">
+  <ellipse cx="1631" cy="537" rx="8" ry="6"/><ellipse cx="1685" cy="535" rx="9" ry="6"/>
+  <g fill="#ffefdf" stroke="none"><circle cx="1633" cy="535" r="2"/><circle cx="1687" cy="533" r="2"/></g></g>
+  <path id="heart" fill="#ff9573" d="M1670 456l-22-21c-16-18 7-35 22-18 15-17 38 0 22 18Z"/>`);
+}
+</script></html>
