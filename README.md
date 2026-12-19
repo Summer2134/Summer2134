@@ -1,4 +1,10 @@
 <p align="center">
+  <a href="https://summer2134.github.io/Summer2134/"><img src="./assets/blesdx.svg" width="100%" alt="blesdx — открыть интерактивную студию Vafels в горах" /></a>
+  <br/>
+  <sub><a href="https://summer2134.github.io/Summer2134/">Зайти в студию ↗</a> · Нажми на монитор, включи свой трек или погладь щенка</sub>
+</p>
+
+<p align="center">
   <img src="./banner.jpg" alt="Vafels Media" width="100%" />
 </p>
 
