@@ -13,6 +13,13 @@
   <a href="https://t.me/g888ng"><img src="https://img.shields.io/badge/%D0%A1%D0%B2%D1%8F%D0%B7%D1%8C-@g888ng-0A0B0E?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact" /></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="./assets/tg-vpn-showcase.jpg" alt="Vafels VPN — РФ-мост и 2 профиля" width="100%" /><br/><sub><b>Vafels VPN</b> · Москва → Швеция · 100 ₽/мес</sub></td>
+    <td align="center" width="50%"><img src="./assets/tg-grid-showcase.jpg" alt="Vafels Media — 6 каналов и 5 ботов" width="100%" /><br/><sub><b>Медиасеть &amp; Боты</b> · 6 каналов · 12 Shorts/день</sub></td>
+  </tr>
+</table>
+
 | Продукт | Коротко | Ссылки |
 |---|---|---|
 | 🛡️ **Vafels VPN** | Приватный VPN · Москва → Швеция · `Reality` + `WS+TLS` · `.exe` и Mini App | [Бот](https://t.me/vafels_vpn_bot) · [@vafelsvpn](https://t.me/vafelsvpn) |
