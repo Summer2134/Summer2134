@@ -34,17 +34,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Summer2134&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6CA8FF&icon_color=3B66FF&text_color=c9d1d9&ring_color=3B66FF&include_all_commits=true&locale=ru" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Summer2134/Summer2134/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Summer2134/Summer2134/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Summer2134/Summer2134/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
-<p align="center">
   <sub><a href="https://www.youtube.com/@youhearnews">YouTube RU</a> • <a href="https://www.youtube.com/@critpulsegames">YouTube US</a> • <a href="https://www.tiktok.com/@youhear_news">TikTok</a> • <a href="https://summer2134.github.io/vafels-media/">vafels-media</a> • private source</sub>
 </p>
