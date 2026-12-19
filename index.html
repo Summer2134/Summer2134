@@ -9,13 +9,13 @@
 .paused svg *{animation-play-state:paused!important}#song{text-align:center;color:#ffd69c;overflow-wrap:anywhere;margin:0 10px 12px}audio{display:block;max-width:90%;margin:auto}[hidden]{display:none}
 @media(max-width:650px){footer,header{font-size:12px;gap:13px}header small{width:100%;order:3}footer{padding:18px 6px}}
 </style>
-<main><header><strong>blesdx</strong><small>Нажми на вывеску, мониторы, лампу или щенка</small><a href="https://github.com/Summer2134">GitHub ↗</a><button id="pause">Пауза</button></header>
+<main><header><strong>blesdx</strong><small>Нажми на вывеску, мониторы, лампу или щенка</small><a href="https://github.com/Summer2134">GitHub</a><button id="pause">Пауза</button></header>
 <section><div id="room"><img src="room/scene.jpg" alt="Студия blesdx над горным озером"></div>
 <a id="name" aria-label="Telegram" href="https://t.me/blesdx" target="_blank" rel="noopener"></a>
 <a id="site" aria-label="Vafels" href="https://vafels.ru/#app" target="_blank" rel="noopener"></a>
 <button id="music" aria-label="Выбрать музыку"></button><button id="lamp" aria-label="Свет" aria-pressed="true"></button><button id="dog" aria-label="Погладить щенка"></button>
 </section>
-<footer><a href="https://vafels.ru/">Vafels ↗</a><a href="https://discord.gg/vafels">VMusic ↗</a><button id="track">Свой трек</button><button id="lights">Свет</button><button id="pet">Погладить</button><a href="https://t.me/blesdx">Telegram ↗</a></footer>
+<footer><a href="https://vafels.ru/">Vafels</a><a href="https://discord.gg/vafels">VMusic</a><button id="track">Свой трек</button><button id="lights">Свет</button><button id="pet">Погладить</button><a href="https://t.me/blesdx">Telegram</a></footer>
 <input hidden type="file" accept="audio/*" id="file"><div id="song" role="status"></div><audio hidden controls></audio></main>
 <script type="module">
 const el=id=>document.getElementById(id),root=document.body;
